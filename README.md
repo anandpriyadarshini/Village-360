@@ -26,7 +26,7 @@ Village360 is a comprehensive web application designed to track, manage, and imp
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/anandpriyadarshini/Village-360.git 
    cd village
    ```
 
